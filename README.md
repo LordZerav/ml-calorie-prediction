@@ -19,4 +19,4 @@ Sumber: Kaggle
 ```
 
 ## Status Proyek
-🔄 In progress (belajar step-by-step)
+✅ Done
